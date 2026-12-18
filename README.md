@@ -19,7 +19,7 @@ One searchable list of US children's product recalls, for parents checking a cri
 
 #### [Fendr](https://github.com/AdnapEngineering/fendr) · [live app](https://fendr.adnapengineering.workers.dev/)
 
-Swipe on real cars to find your kind of car. There is no sign-up, and you get an answer in 12 to 20 swipes. It's a new project, and the next step is testing it with people.
+Swipe on real cars to find your kind of car. There is no sign-up, and you get an answer in 12 to 20 swipes. Testing it with people showed that taste often crosses body styles, so the results now name a look, such as sporty, or a price range, not only a body style.
 
 - **Product:** the deck adapts to what you like, each suggestion comes with a reason, and if no pattern is clear it says so instead of guessing
 - **Scoring:** plain, explainable code with no AI, tested on simulated people: the top style has to be right for at least 95% of them

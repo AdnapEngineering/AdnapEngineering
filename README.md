@@ -21,8 +21,8 @@ One searchable list of US children's product recalls, for parents checking a cri
 
 Swipe on real cars to find your kind of car. There is no sign-up, and you get an answer in 12 to 20 swipes. Testing it with people showed that taste often crosses body styles, so the results now name a look, such as sporty, or a price range, not only a body style.
 
-- **Product:** the deck adapts to what you like, each suggestion comes with a reason, and if no pattern is clear it says so instead of guessing
-- **Scoring:** plain, explainable code with no AI, tested on simulated people: the top style has to be right for at least 95% of them
+- **Product:** the deck adapts to what you like, each suggestion comes with a reason, and if no pattern is clear it says so, and labels the few cars it shows as a guess
+- **Scoring:** plain, explainable code with no AI, tested on simulated people: the top style has to be right for at least 95% of those who like body styles
 - **Built with:** React 19, TypeScript, Vite, Tailwind and Playwright, as an installable app that works offline, deployed to Cloudflare on every merge
 
 #### [Job Search Pipeline](https://github.com/AdnapEngineering/job-search-pipeline)
@@ -31,6 +31,7 @@ Searches over a million job postings a run and sends me the few that fit. I set 
 
 - **Funnel:** cheap rules on location, title, pay and experience run first, so the AI review only sees the best matches
 - **AI with checks:** the model grades each job against a rubric, but Python verifies its quotes from the posting and computes the final score
+- **Untrusted input:** postings are fenced off in every prompt, and the Antigravity and Claude Code reviewers run without file, command or web tools
 - **Built with:** Python, uv, cron, the Notion API, and Claude Code, Codex or Antigravity for the review
 
 #### [Resume Tailor](https://github.com/AdnapEngineering/resume-tailor)

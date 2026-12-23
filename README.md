@@ -14,6 +14,7 @@ I'm open to **senior full-stack** roles, especially on **growth and product** te
 One searchable list of US children's product recalls, for parents checking a crib or car seat. The official recall site has no usable filter for children's products, and car seat recalls are published by a different agency.
 
 - **Search:** tolerates typos, and filters by product type, hazard and remedy live in the URL, so a search can be shared
+- **My gear:** a list of what you own, checked against every recall at once. It stays in the browser and its link, and is never sent to a server
 - **Data:** a daily job pulls both agencies' recalls into a database and rebuilds the site, with validation and retries so a bad fetch never publishes half the data
 - **Built with:** TypeScript, React, Astro, Node, Turso (SQLite), Drizzle, Zod, GitHub Actions, and Playwright with axe accessibility checks
 
